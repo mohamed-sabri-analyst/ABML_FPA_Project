@@ -21,19 +21,19 @@ A Power BI FP&A model linking P&L, budget, capex, cash flow, receivables and pay
 ## Dashboard pages
 
 ### P&L
-![P&L](screenshots/P%26L.png)
+![P&L](P%26L.png)
 
 ### Variance
-![Variance](screenshots/Variance.png)
+![Variance](Variance.png)
 
 ### Cost Control
-![Cost Control](screenshots/Cost%20Control.png)
+![Cost Control](Cost%20Control.png)
 
 ### Capex
-![Capex](screenshots/Capex.png)
+![Capex](Capex.png)
 
 ### Working Capital
-![Working Capital](screenshots/Working%20Capital.png)
+![Working Capital](Working%20Capital.png)
 
 ## DAX
 
